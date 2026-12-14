@@ -10,6 +10,8 @@ def validate_submission(data):
     errors = []
     if not data.get("student_name", "").strip():
         errors.append("Student name is required")
+    if not data.get("registration_number", "").strip():
+        errors.append("Registration number is required")
     if not data.get("assignment_title", "").strip():
         errors.append("Assignment title is required")
     url = data.get("submission_url", "").strip()
